@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+}
+
+
+
+button {
+    display: flex;
+    margin-top: 20%;
+    margin-left: 40%;
+    padding: 10px 25px;
+    font-size: 18px;
+    font-family: Georgia;
+    background-color: burlywood;
+    color: rgb(17, 17, 82);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 5px khaki,
+                0 0 25px khaki;
+}
+
+
+
+button:hover {
+    color: transparent;
+    background: url(./btn-bg.jpg);
+    background-size: cover;
+    background-clip: text;
+    animation: animate 4s linear infinite;
+    box-shadow: 0 0 5px burlywood,
+                0 0 25px blanchedalmond,
+                0 0 50px burlywood;
+}
+@keyframes animate {
+    to {
+        background-position: 500px;
+    }
+}
